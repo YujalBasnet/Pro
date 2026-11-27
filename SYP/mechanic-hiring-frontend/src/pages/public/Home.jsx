@@ -147,7 +147,7 @@ export default function Home() {
             to="/hire-mechanics"
             className="inline-block px-10 py-4 bg-white text-blue-600 rounded-lg font-bold text-lg hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg"
           >
-            Start Hiring Now
+            Start Hiring Now!!!!
           </Link>
         </div>
       </section>
